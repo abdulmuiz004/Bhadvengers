@@ -840,6 +840,209 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .form-submit:disabled { cursor: progress; opacity: .68; transform: none; }
 .form-footnote { margin: 12px 0 0; color: #758496; font-size: 8px; line-height: 1.6; text-align: center; }
 
+.invitation-page {
+  background:
+    radial-gradient(ellipse at 50% 14%, rgba(177, 137, 55, .12), transparent 32rem),
+    linear-gradient(180deg, #090b08 0%, #0b0e0b 100%);
+}
+
+.invitation-main { overflow: hidden; }
+.invitation-hero {
+  position: relative;
+  min-height: 530px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  padding: 80px var(--page-gutter) 70px;
+  border-bottom: 1px solid rgba(192, 161, 91, .18);
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 52%, rgba(151, 124, 61, .14), transparent 22rem),
+    linear-gradient(rgba(6, 8, 6, .42), rgba(6, 8, 6, .82)),
+    repeating-linear-gradient(135deg, transparent 0 28px, rgba(181, 154, 92, .025) 29px 30px);
+}
+
+.doom-sigil {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 19px;
+  color: #c9b479;
+}
+.doom-mask {
+  position: relative;
+  display: block;
+  width: 58px;
+  height: 70px;
+  border: 1px solid rgba(207, 182, 112, .75);
+  clip-path: polygon(50% 0, 88% 12%, 100% 58%, 72% 100%, 28% 100%, 0 58%, 12% 12%);
+  background: linear-gradient(135deg, #a68e50, #4e4327 55%, #d0b96e);
+  box-shadow: 0 0 24px rgba(200, 174, 101, .12);
+}
+.doom-mask i, .doom-mask b {
+  position: absolute;
+  top: 29px;
+  width: 17px;
+  height: 5px;
+  border-top: 1px solid #17180f;
+  border-bottom: 1px solid #17180f;
+  content: "";
+}
+.doom-mask i { left: 8px; transform: rotate(12deg); }
+.doom-mask b { right: 8px; transform: rotate(-12deg); }
+.doom-mask::after {
+  position: absolute;
+  bottom: 11px;
+  left: 50%;
+  width: 22px;
+  height: 1px;
+  background: #17180f;
+  content: "";
+  transform: translateX(-50%);
+}
+.doom-name {
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: .18em;
+  line-height: 1.1;
+  text-align: left;
+}
+.doom-name strong { color: #ede2b6; font-size: 16px; }
+.invitation-kicker {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #a89a71;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .18em;
+}
+.invitation-kicker i { width: 34px; height: 1px; background: #a89a71; }
+.invitation-hero h1 {
+  margin: 18px 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(74px, 9vw, 128px);
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: .78;
+  text-transform: uppercase;
+}
+.invitation-hero h1 em {
+  color: #baaa73;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: .72em;
+  font-weight: 600;
+  text-transform: none;
+}
+.invitation-hero > p { margin: 13px 0 0; color: #918c7d; font-size: 10px; letter-spacing: .08em; }
+
+.invitation-letter {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 760px);
+  justify-content: center;
+  gap: 48px;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+.invitation-seal {
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  border: 1px solid rgba(190, 163, 99, .22);
+  color: #aaa071;
+  text-align: center;
+}
+.invitation-seal strong {
+  width: 94px;
+  height: 94px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #bca967;
+  border-radius: 50%;
+  color: #d7c98f;
+  font-family: var(--font-display);
+  font-size: 64px;
+  box-shadow: inset 0 0 0 8px rgba(188, 169, 103, .06), 0 0 30px rgba(188, 169, 103, .06);
+}
+.invitation-seal span { font-size: 7px; font-weight: 800; letter-spacing: .16em; }
+.invitation-seal small { color: #77735e; font-size: 6px; letter-spacing: .12em; }
+.letter-document {
+  position: relative;
+  padding: 38px 48px 42px;
+  border: 1px solid rgba(199, 173, 104, .24);
+  background:
+    linear-gradient(135deg, rgba(207, 184, 118, .035), transparent 24%),
+    rgba(15, 18, 14, .92);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .28);
+}
+.letter-topline {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(188, 164, 101, .16);
+  color: #91845f;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.letter-salutation { margin: 28px 0 5px; color: #a99f7d; font-family: "Cormorant Garamond", Georgia, serif; font-size: 20px; }
+.letter-document h2 {
+  margin: 0 0 18px;
+  color: #eee8d2;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 5vw, 62px);
+  line-height: .92;
+  text-transform: uppercase;
+}
+.letter-body { max-width: 620px; color: #aaa999; font-family: "Cormorant Garamond", Georgia, serif; font-size: 18px; line-height: 1.65; }
+.letter-body strong { color: #d7cb9d; }
+.invited-heroes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 28px 0;
+}
+.invited-heroes article { position: relative; min-height: 210px; overflow: hidden; border: 1px solid rgba(189, 164, 102, .14); }
+.invited-heroes img { width: 100%; height: 210px; object-fit: cover; filter: grayscale(.45) sepia(.12); }
+.invited-heroes article::after { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(6, 8, 6, .94)); content: ""; }
+.invited-heroes div { position: absolute; z-index: 1; right: 12px; bottom: 11px; left: 12px; display: flex; flex-direction: column; }
+.invited-heroes span { color: #b1a679; font-size: 6px; font-weight: 800; letter-spacing: .12em; }
+.invited-heroes strong { margin-top: 3px; font-family: var(--font-display); font-size: 20px; line-height: 1; }
+.letter-declaration {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  align-items: end;
+  gap: 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(188, 164, 101, .16);
+}
+.letter-declaration > p { max-width: 430px; margin: 0; color: #918f80; font-family: "Cormorant Garamond", Georgia, serif; font-size: 16px; line-height: 1.55; }
+.doom-signature { display: flex; flex-direction: column; color: #d3c58f; text-align: right; }
+.doom-signature span { font-family: "Cormorant Garamond", Georgia, serif; font-size: 24px; font-style: italic; }
+.doom-signature small { color: #77745f; font-size: 7px; letter-spacing: .12em; text-transform: uppercase; }
+.invitation-action {
+  min-height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 55px var(--page-gutter);
+  border-top: 1px solid rgba(190, 163, 99, .16);
+  background: linear-gradient(90deg, rgba(152, 126, 61, .09), transparent 48%, rgba(126, 119, 75, .06));
+}
+.invitation-action p { margin: 0; color: #9e9a88; font-family: "Cormorant Garamond", Georgia, serif; font-size: 25px; }
+.invitation-action p span { display: block; color: #d2c68f; font-family: var(--font-display); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+
+@media (max-width: 900px) {
+  .primary-nav { gap: clamp(18px, 2.5vw, 28px); }
+  .nav-link { font-size: 10px; }
+  .invitation-letter { grid-template-columns: 150px minmax(0, 1fr); gap: 28px; }
+  .letter-document { padding: 32px 30px 36px; }
+}
+
 @keyframes ring-turn { to { transform: rotate(360deg); } }
 @keyframes current-drift { from { transform: rotate(38deg) translate3d(-1.5%, -1%, 0) scale(.96); } to { transform: rotate(46deg) translate3d(2%, 1.5%, 0) scale(1.04); } }
 @keyframes copy-arrive { from { opacity: 0; filter: blur(8px); transform: translateY(20px); } to { opacity: 1; filter: blur(0); transform: translateY(0); } }
@@ -999,6 +1202,24 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .join-visual { display: none; }
   .join-form { padding: 24px 20px 22px; }
   .form-heading h2 { font-size: 32px; }
+  .invitation-hero { min-height: 500px; padding: 62px 23px 55px; }
+  .invitation-hero h1 { font-size: clamp(62px, 17vw, 86px); }
+  .invitation-kicker { font-size: 6px; gap: 8px; }
+  .invitation-kicker i { width: 18px; }
+  .invitation-hero > p { max-width: 280px; font-size: 8px; }
+  .invitation-letter { grid-template-columns: 1fr; gap: 22px; padding-top: 58px; padding-bottom: 58px; }
+  .invitation-seal { width: 150px; height: 150px; justify-self: center; }
+  .invitation-seal strong { width: 68px; height: 68px; font-size: 46px; }
+  .letter-document { padding: 25px 20px 28px; }
+  .letter-topline { gap: 12px; font-size: 6px; }
+  .letter-salutation { font-size: 17px; }
+  .letter-document h2 { font-size: 43px; }
+  .letter-body { font-size: 16px; }
+  .invited-heroes { grid-template-columns: 1fr; }
+  .invited-heroes article, .invited-heroes img { height: 220px; min-height: 220px; }
+  .letter-declaration { grid-template-columns: 1fr; }
+  .doom-signature { align-items: flex-end; }
+  .invitation-action { align-items: flex-start; flex-direction: column; justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {

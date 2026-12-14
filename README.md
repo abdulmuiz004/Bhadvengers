@@ -28,3 +28,7 @@ Anyone with the public URL can view the website and its images while the tunnel 
 
 The join form compresses the selected photo and saves the profile in the current browser's local storage. New profiles appear on the Members page on that same browser and device; they are not uploaded or shared with other visitors.
 
+## Doomsday invitation
+
+The Dr. Doom invitation page is available at `/invitation.html`. GitHub Pages publishes it with the rest of the site from the `main` branch.
+

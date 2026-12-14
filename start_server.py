@@ -12,7 +12,7 @@ PORT = 8000
 URL = f"http://{HOST}:{PORT}/"
 PROJECT_ROOT = Path(__file__).resolve().parent
 ASSETS_ROOT = (PROJECT_ROOT / "assets").resolve()
-PUBLIC_PAGES = {"/", "/index.html", "/members.html", "/join.html", "/styles.css", "/site.js"}
+PUBLIC_PAGES = {"/", "/index.html", "/members.html", "/join.html", "/invitation.html", "/styles.css", "/site.js"}
 
 
 class WebsiteHandler(SimpleHTTPRequestHandler):
