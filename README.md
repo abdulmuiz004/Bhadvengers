@@ -30,5 +30,5 @@ The join form compresses the selected photo and saves the profile in the current
 
 ## Doomsday invitation
 
-The Dr. Doom invitation page is available at `/invitation.html`. GitHub Pages publishes it with the rest of the site from the `main` branch.
+The Dr. Doom invitation page is available at `/invitation/`. GitHub Pages publishes it with the rest of the site from the `main` branch.
 
